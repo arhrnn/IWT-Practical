@@ -1,0 +1,27 @@
+Aim: Deploy a tested and optimized static website on GitHub Pages. Create and configure
+the repository, upload the required website files, and verify the live deployment.
+
+Theory / Procedure:
+ GitHub Pages Hosting: GitHub Pages is a static site hosting service that takes HTML,
+CSS, and JavaScript files directly from a GitHub repository and publishes a live
+website over HTTPS. Since it hosts static assets only, all file paths must be relative
+and case-sensitive.
+
+Deployment Steps:
+1. Prepare Project Files: Ensure the main entry file is named index.html in the root
+folder, and verify that all relative asset paths (CSS, JS, images) use exact lowercase
+filenames and forward slashes (/).
+2. Create a GitHub Repository: Log in to GitHub
+([https://github.com](https://github.com)), click + → New repository, enter a
+repository name (e.g., iwt-portfolio), set visibility to Public, and click Create
+repository.
+3. Upload Website Files: Click Add file → Upload files, drag and drop index.html
+along with all CSS/image folders into the repository, add a commit message (e.g.,
+Initial website deployment), and click Commit changes.
+4. Configure GitHub Pages: Open repository Settings → Pages (under Code and
+automation). Under Build and deployment → Source, select Deploy from a branch,
+choose the main branch and / (root) folder, and click Save.
+5. Verify Live Deployment: Wait 1–2 minutes and refresh the Pages settings screen to
+get the live URL (https://<username>.github.io/iwt-portfolio/). Open the link in a
+browser and check DevTools Console/Network tabs to confirm all pages and assets
+load without 404 errors.
